@@ -1,0 +1,23 @@
+* {
+  outline: 2px solid red;
+}
+
+body {
+    background-color: #e5e3da;
+}
+
+.title {
+    color: black;
+    font-family: "Bodoni Moda", serif;
+    font-weight: 900;
+    font-size:80px;
+}
+
+nav {
+
+}
+
+.header {
+    color: black;
+
+}
